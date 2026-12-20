@@ -8,7 +8,6 @@ My interests span distributed systems, microservices, cloud infrastructure, AI-n
 
 I enjoy working across the entire product lifecycle — from understanding problems and defining requirements to designing architecture, building interfaces, engineering backend systems, and thinking about distribution.
 
-Currently building **Fleeting Cloud**, while exploring agentic engineering, AI-powered software, and new approaches to building scalable products.
 
 ---
 
